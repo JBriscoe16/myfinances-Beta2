@@ -1,43 +1,28 @@
-
 # MyFinances TTU — Beta 2
 
-## ENGR 1340 | Project 2
+ENGR 1340 | Project 2, Milestone 2
 
-### Project Overview
+MyFinances TTU helps Texas Tech students keep track of monthly spending, budgets, and savings goals. This version keeps the team's original five page layouts and adds working browser-based features.
 
-MyFinances TTU is a budgeting website designed to help Texas Tech students manage their expenses, plan monthly budgets, and track their savings.
+## Team and pages
+- Muhammad Faizan — Home / Login (`index.html`)
+- Isaac Akowanou — Sign Up (`signup.html`)
+- Aaryan Lawand — Monthly Budgets (`budget.html`)
+- Roman Pearson — Dashboard (`dashboard.html`)
+- Jonathon Briscoe — Savings Goals (`goals.html`)
+- Extra — Profile (`profile.html`)
 
-Our team, Beta 2, is developing the website using HTML and CSS.
+## How to run
+Run `python3 -m http.server 8000` from this folder, then open `http://localhost:8000`.
 
-### Project Proposal
+## How it works
+Create an account on the Sign Up page and log in with your email and password. Your finances start blank unless you fill in optional startup budget values. Add expenses, income, budget limits, and savings goals through the provided controls. Each account has separate data saved on the same browser.
 
-| Item | Description |
-|---|---|
-| App Name | MyFinances TTU |
-| Team | Beta 2 |
-| App Type | Personal Finance / Budget Tracker |
-| Target Users | Texas Tech students |
-| Problem | Students need an easier way to manage their expenses and savings. |
-| Solution | A simple website for tracking budgets, spending, and savings goals. |
+**Important:** This is a class project using browser-local storage and local password verification. It does not provide secure cross-device online accounts or a bank connection. Do not use a password that protects other accounts.
 
-### Team Members and Pages
+## GitHub Pages
+Files can be published as a static website via GitHub Pages. Sign Up / Log In work within the same browser but do not synchronize accounts to other devices. GitHub Pages deployment should be configured by the team after review.
 
-| Team Member | Assigned Page |
-|---|---|
-| Muhammad Faizan | Home/Login (`index.html`) |
-| Isaac Akowanou | Sign Up (`signup.html`) |
-| Aaryan Lawand | Monthly Budgets (`budget.html`) |
-| Roman Pearson | Dashboard (`dashboard.html`) |
-| Jonathon Briscoe | Savings Goals (`goals.html`) |
+### Interface changes
 
-### Milestone 1 Progress
-
-We have created the main HTML pages and started styling them using our shared `css/styles.css` file.
-
-Some navigation links, layouts, and other features still need improvements.
-
-### Next Steps
-
-- Improve navigation between pages.
-- Fix remaining HTML and CSS issues.
-- Make the website more consistent with our Figma designs.
+Dashboard uses the main top navigation without a second sidebar. Account pages have shorter copy and a simple footer.
